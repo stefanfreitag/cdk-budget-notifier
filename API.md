@@ -4,6 +4,8 @@
 
 ### BudgetNotifier <a name="BudgetNotifier" id="aws_budget_notifier.BudgetNotifier"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 #### Initializers <a name="Initializers" id="aws_budget_notifier.BudgetNotifier.Initializer"></a>
 
 ```typescript
@@ -141,7 +143,7 @@ The tree node.
 
 ### BudgetNotifierProps <a name="BudgetNotifierProps" id="aws_budget_notifier.BudgetNotifierProps"></a>
 
-Configuration options of the {@link BudgetNotifier BudgetNotifier}.
+Configuration options of the {@link BudgetNotifier | BudgetNotifier}.
 
 #### Initializer <a name="Initializer" id="aws_budget_notifier.BudgetNotifierProps.Initializer"></a>
 
